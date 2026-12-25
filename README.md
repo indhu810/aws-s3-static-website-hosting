@@ -112,3 +112,10 @@ Owner ID, ETag and sample generated passwords are masked in the PDF for safe sha
 ---
 
 **Indhu K** · [LinkedIn](https://www.linkedin.com/in/indhu-k-278530346) · [GitHub](https://github.com/indhu810) · AWS Builder Center: [@indhucloud10](https://builder.aws.com/community/@indhucloud10/)
+
+## 📬 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/indhu-k-278530346
+- GitHub: https://github.com/indhu810
+- Portfolio: https://indhu810.github.io/
+- AWS Builder Center: https://builder.aws.com/community/@indhucloud10/
